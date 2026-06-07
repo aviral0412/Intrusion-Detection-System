@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Intrusion Detection System</title>
+</head>
+
+<body style="
+    text-align:center;
+    font-family:Arial;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color:white;
+">
+
+    <h1 style="margin-top:50px;">🔐 Intrusion Detection System</h1>
+
+    <form action="/predict" method="post">
+        <button style="
+            margin-top:30px;
+            padding:15px 30px;
+            font-size:18px;
+            background-color:#27ae60;
+            color:white;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;">
+            Check Network Traffic
+        </button>
+    </form>
+
+    <h2 style="
+        margin-top:40px;
+        font-size:28px;
+        color: {% if 'Attack' in result %} #ff4d4d {% else %} #00ffcc {% endif %};
+    ">
+        {{ result }}
+    </h2>
+<img src="/static/graph.png" width="400">
+
+
+
+</body>
+</html>
